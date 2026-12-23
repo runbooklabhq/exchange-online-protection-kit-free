@@ -1,6 +1,6 @@
 # Exchange Online Protection Kit: Top 5
 
-_Version 1.0 (2026-10-28; facts re-read on Microsoft Learn 2026-10-28; validated: quality gate, read-only guard, syntax check, Excel recalc)_
+_Version 1.0.1 (2026-12-17; README: SMTP AUTH date updated; controls unchanged, facts re-read on Microsoft Learn 2026-10-28)_
 
 Five Exchange Online protection controls to put in place first: the Standard preset security policy (Strict for priority accounts), automatic external forwarding blocked, SPF and DKIM for every sending domain, DMARC on its way to p=reject, and the anti-malware attachment filter with zero-hour auto purge. Free. Each control has why, steps, impact, rollback, a read-only PowerShell check, how to verify, licence, effort and the Microsoft Learn page it is based on.
 
